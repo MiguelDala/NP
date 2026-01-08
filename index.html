@@ -16,6 +16,9 @@
     >
 </head>
 <body>
+    <!-- Barra de progresso do scroll -->
+    <div class="scroll-progress"></div>
+    
     <!-- Menu de Navegação -->
     <nav id="navbar">
         <div class="nav-container">
@@ -29,11 +32,309 @@
                 <li><a href="#teaching">Ensino</a></li>
                 <li><a href="#contact">Contacto</a></li>
             </ul>
-            <button class="menu-toggle">
-                <i class="fas fa-bars"></i>
-            </button>
+            <div class="nav-actions">
+                <button id="themeToggle" class="theme-toggle" aria-label="Alternar tema">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="menu-toggle" aria-label="Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
         </div>
     </nav>
+
+    <!-- Secção Destaques - Carrossel Automático -->
+    <section id="highlights" class="section highlights">
+        <div class="carousel-container">
+                <div class="carousel-wrapper">
+                    <!-- Destaque 1: IA no Ensino Superior -->
+                    <div class="highlight-card carousel-item active" style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images - Cópia.jpg');">
+                        <div class="container" style="text-align:center">
+                            <h1 class="highlight-title">Exploração da Inteligência Artificial no Ensino Superior</h1>
+                            <p class="highlight-lead" style="margin:0 auto">
+                                Exploração de como tornar o uso da IA mais eficaz no ensino superior.
+                            </p>
+                            <div class="highlight-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <span>Projeto em curso</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-users"></i>
+                                    <span>Colaboração internacional</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-graduation-cap"></i>
+                                    <span>Foco em inovação pedagógica</span>
+                                </div>
+                            </div>
+                            <p>
+                                <a href="https://erasmus-plus.ec.europa.eu" class="btn btn-light btn-lg" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-arrow-circle-right" style="padding-right:10px"></i>
+                                    Ver mais detalhes
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Destaque 2: Erasmus+ KA220-HED -->
+                    <div class="highlight-card carousel-item" style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1200&q=80');">
+                        <div class="container" style="text-align:center">
+                            <h1 class="highlight-title">Pela União Europeia (Erasmus+ KA220-HED)</h1>
+                            <p class="highlight-lead" style="margin:0 auto">
+                                Projeto financiado pela União Europeia no âmbito do programa Erasmus+ KA220-HED,
+                                focado em inovação pedagógica com recurso a Inteligência Artificial.
+                            </p>
+                            <div class="highlight-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-euro-sign"></i>
+                                    <span>Financiamento europeu</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-globe-europe"></i>
+                                    <span>Programa Erasmus+</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-lightbulb"></i>
+                                    <span>Inovação pedagógica</span>
+                                </div>
+                            </div>
+                            <p>
+                                <a href="https://erasmus-plus.ec.europa.eu" class="btn btn-light btn-lg" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-arrow-circle-right" style="padding-right:10px"></i>
+                                    Programa Erasmus+
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Destaque 3: #Promptme4Better -->
+                    <div class="highlight-card carousel-item" style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=1200&q=80');">
+                        <div class="container" style="text-align:center">
+                            <h1 class="highlight-title">#Promptme4Better</h1>
+                            <p class="highlight-lead" style="margin:0 auto">
+                                Iniciativa #Promptme4Better para promover o uso responsável e eficaz de modelos de IA
+                                no apoio ao ensino e aprendizagem no ensino superior.
+                            </p>
+                            <div class="highlight-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-hashtag"></i>
+                                    <span>Iniciativa ativa</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <span>Uso responsável de IA</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-book-reader"></i>
+                                    <span>Apoio ao ensino superior</span>
+                                </div>
+                            </div>
+                            <p>
+                                <a href="https://erasmus-plus.ec.europa.eu" class="btn btn-light btn-lg" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-arrow-circle-right" style="padding-right:10px"></i>
+                                    Saber mais sobre o projeto
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Destaque 4: Sistema de Backoffice com Destaques Dinâmicos -->
+                    <div class="highlight-card carousel-item" style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=80');">
+                        <div class="container" style="text-align:center">
+                            <h1 class="highlight-title">Sistema de Backoffice com Destaques Dinâmicos</h1>
+                            <p class="highlight-lead" style="margin:0 auto">
+                                Uma solução integrada entre gestão administrativa e apresentação pública de conteúdos académicos e dinâmicos.
+                            </p>
+                            <div class="highlight-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-cogs"></i>
+                                    <span>Gestão administrativa</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-sync-alt"></i>
+                                    <span>Conteúdos dinâmicos</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-university"></i>
+                                    <span>Conteúdos académicos</span>
+                                </div>
+                            </div>
+                            <p>
+                                <a href="#" class="btn btn-light btn-lg" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-arrow-circle-right" style="padding-right:10px"></i>
+                                    Explorar sistema
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Destaque 5: Painel Administrativo e Conteúdos Destacados -->
+                    <div class="highlight-card carousel-item" style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&q=80');">
+                        <div class="container" style="text-align:center">
+                            <h1 class="highlight-title">Painel Administrativo e Conteúdos Destacados</h1>
+                            <p class="highlight-lead" style="margin:0 auto">
+                                Gerenciamento eficiente de conteúdos em destaque com controle, edição e pré-visualização.
+                            </p>
+                            <div class="highlight-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-edit"></i>
+                                    <span>Edição simplificada</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-eye"></i>
+                                    <span>Pré-visualização</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-sliders-h"></i>
+                                    <span>Controle total</span>
+                                </div>
+                            </div>
+                            <p>
+                                <a href="#" class="btn btn-light btn-lg" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-arrow-circle-right" style="padding-right:10px"></i>
+                                    Ver painel administrativo
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Destaque 6: Site Público com Destaque Rotativo -->
+                    <div class="highlight-card carousel-item" style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=1200&q=80');">
+                        <div class="container" style="text-align:center">
+                            <h1 class="highlight-title">Site Público com Destaque Rotativo</h1>
+                            <p class="highlight-lead" style="margin:0 auto">
+                                Experiência visual dinâmica com banners rotativos automáticos e secções informativas.
+                            </p>
+                            <div class="highlight-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-images"></i>
+                                    <span>Banners rotativos</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-magic"></i>
+                                    <span>Experiência dinâmica</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-info-circle"></i>
+                                    <span>Secções informativas</span>
+                                </div>
+                            </div>
+                            <p>
+                                <a href="#" class="btn btn-light btn-lg" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-arrow-circle-right" style="padding-right:10px"></i>
+                                    Ver site público
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Destaque 7: Integração e Requisitos Técnicos -->
+                    <div class="highlight-card carousel-item" style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1200&q=80');">
+                        <div class="container" style="text-align:center">
+                            <h1 class="highlight-title">Integração e Requisitos Técnicos</h1>
+                            <p class="highlight-lead" style="margin:0 auto">
+                                Preparado para integração futura e com alta performance e segurança.
+                            </p>
+                            <div class="highlight-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-plug"></i>
+                                    <span>Integração futura</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-tachometer-alt"></i>
+                                    <span>Alta performance</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-lock"></i>
+                                    <span>Segurança garantida</span>
+                                </div>
+                            </div>
+                            <p>
+                                <a href="#" class="btn btn-light btn-lg" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-arrow-circle-right" style="padding-right:10px"></i>
+                                    Saber mais sobre integração
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Destaque 8: Investigação em Sistemas Distribuídos -->
+                    <div class="highlight-card carousel-item" style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1200&q=80');">
+                        <div class="container" style="text-align:center">
+                            <h1 class="highlight-title">Investigação em Sistemas Distribuídos</h1>
+                            <p class="highlight-lead" style="margin:0 auto">
+                                Pesquisa avançada em arquiteturas distribuídas, computação móvel e engenharia de software.
+                            </p>
+                            <div class="highlight-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-network-wired"></i>
+                                    <span>Arquiteturas distribuídas</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-mobile-alt"></i>
+                                    <span>Computação móvel</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-code"></i>
+                                    <span>Engenharia de software</span>
+                                </div>
+                            </div>
+                            <p>
+                                <a href="#publications" class="btn btn-light btn-lg">
+                                    <i class="fas fa-arrow-circle-right" style="padding-right:10px"></i>
+                                    Ver publicações
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Destaque 9: Universidade Beira Interior - UNITA - SINS Lab -->
+                    <div class="highlight-card carousel-item highlight-card-with-image" style="background-image: url('4eb15833-9841-477f-a209-2cbf49b8cb47.jpeg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+                        <div class="container" style="text-align:center; position: relative; z-index: 2;">
+                            <h1 class="highlight-title">Universidade Beira Interior - UNITA - SINS Lab</h1>
+                            <p class="highlight-lead" style="margin:0 auto">
+                                Laboratório de Sistemas Inteligentes e Distribuídos na Universidade da Beira Interior, 
+                                integrado na rede UNITA, promovendo investigação e inovação em tecnologias avançadas.
+                            </p>
+                            <div class="highlight-details">
+                                <div class="detail-item">
+                                    <i class="fas fa-university"></i>
+                                    <span>Universidade da Beira Interior</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-flask"></i>
+                                    <span>SINS Lab</span>
+                                </div>
+                                <div class="detail-item">
+                                    <i class="fas fa-network-wired"></i>
+                                    <span>Rede UNITA</span>
+                                </div>
+                            </div>
+                            <p>
+                                <a href="https://www.exemplo.com" class="btn btn-light btn-lg" target="_blank" rel="noopener noreferrer">
+                                    <i class="fas fa-arrow-circle-right" style="padding-right:10px"></i>
+                                    Saber mais sobre o laboratório
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Indicadores do carrossel -->
+                <div class="carousel-indicators">
+                    <span class="indicator active" data-slide="0"></span>
+                    <span class="indicator" data-slide="1"></span>
+                    <span class="indicator" data-slide="2"></span>
+                    <span class="indicator" data-slide="3"></span>
+                    <span class="indicator" data-slide="4"></span>
+                    <span class="indicator" data-slide="5"></span>
+                    <span class="indicator" data-slide="6"></span>
+                    <span class="indicator" data-slide="7"></span>
+                    <span class="indicator" data-slide="8"></span>
+                </div>
+            </div>
+    </section>
 
     <!-- Seção Hero/Home -->
     <section id="home" class="section hero">
@@ -64,157 +365,6 @@
         </div>
     </section>
 
-   <!-- Secção Destaques - Carrossel Automático -->
-   <section id="highlights" class="section highlights">
-    <div class="container">
-        <div class="carousel-container">
-            <div class="carousel-wrapper">
-                <!-- Destaque 1: IA no Ensino Superior -->
-                <div class="highlight-card carousel-item active" style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images - Cópia.jpg');">
-                    <div class="container" style="text-align:center">
-                        <h1 class="highlight-title">Exploração da Inteligência Artificial no Ensino Superior</h1>
-                        <p class="highlight-lead" style="margin:0 auto">
-                            Exploração de como tornar o uso da IA mais eficaz no ensino superior.
-                        </p>
-                        <p>
-                            <a href="https://erasmus-plus.ec.europa.eu" class="btn btn-light btn-lg" target="_blank" rel="noopener noreferrer">
-                                <i class="fas fa-arrow-circle-right" style="padding-right:10px"></i>
-                                Ver mais detalhes
-                            </a>
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Destaque 2: Erasmus+ KA220-HED -->
-                <div class="highlight-card carousel-item" style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1200&q=80');">
-                    <div class="container" style="text-align:center">
-                        <h1 class="highlight-title">Pela União Europeia (Erasmus+ KA220-HED)</h1>
-                        <p class="highlight-lead" style="margin:0 auto">
-                            Projeto financiado pela União Europeia no âmbito do programa Erasmus+ KA220-HED,
-                            focado em inovação pedagógica com recurso a Inteligência Artificial.
-                        </p>
-                        <p>
-                            <a href="https://erasmus-plus.ec.europa.eu" class="btn btn-light btn-lg" target="_blank" rel="noopener noreferrer">
-                                <i class="fas fa-arrow-circle-right" style="padding-right:10px"></i>
-                                Programa Erasmus+
-                            </a>
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Destaque 3: #Promptme4Better -->
-                <div class="highlight-card carousel-item" style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=1200&q=80');">
-                    <div class="container" style="text-align:center">
-                        <h1 class="highlight-title">#Promptme4Better</h1>
-                        <p class="highlight-lead" style="margin:0 auto">
-                            Iniciativa #Promptme4Better para promover o uso responsável e eficaz de modelos de IA
-                            no apoio ao ensino e aprendizagem no ensino superior.
-                        </p>
-                        <p>
-                            <a href="https://erasmus-plus.ec.europa.eu" class="btn btn-light btn-lg" target="_blank" rel="noopener noreferrer">
-                                <i class="fas fa-arrow-circle-right" style="padding-right:10px"></i>
-                                Saber mais sobre o projeto
-                            </a>
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Destaque 4: Sistema de Backoffice com Destaques Dinâmicos -->
-                <div class="highlight-card carousel-item" style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=80');">
-                    <div class="container" style="text-align:center">
-                        <h1 class="highlight-title">Sistema de Backoffice com Destaques Dinâmicos</h1>
-                        <p class="highlight-lead" style="margin:0 auto">
-                            Uma solução integrada entre gestão administrativa e apresentação pública de conteúdos académicos e dinâmicos.
-                        </p>
-                        <p>
-                            <a href="#" class="btn btn-light btn-lg" target="_blank" rel="noopener noreferrer">
-                                <i class="fas fa-arrow-circle-right" style="padding-right:10px"></i>
-                                Explorar sistema
-                            </a>
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Destaque 5: Painel Administrativo e Conteúdos Destacados -->
-                <div class="highlight-card carousel-item" style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&q=80');">
-                    <div class="container" style="text-align:center">
-                        <h1 class="highlight-title">Painel Administrativo e Conteúdos Destacados</h1>
-                        <p class="highlight-lead" style="margin:0 auto">
-                            Gerenciamento eficiente de conteúdos em destaque com controle, edição e pré-visualização.
-                        </p>
-                        <p>
-                            <a href="#" class="btn btn-light btn-lg" target="_blank" rel="noopener noreferrer">
-                                <i class="fas fa-arrow-circle-right" style="padding-right:10px"></i>
-                                Ver painel administrativo
-                            </a>
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Destaque 6: Site Público com Destaque Rotativo -->
-                <div class="highlight-card carousel-item" style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=1200&q=80');">
-                    <div class="container" style="text-align:center">
-                        <h1 class="highlight-title">Site Público com Destaque Rotativo</h1>
-                        <p class="highlight-lead" style="margin:0 auto">
-                            Experiência visual dinâmica com banners rotativos automáticos e secções informativas.
-                        </p>
-                        <p>
-                            <a href="#" class="btn btn-light btn-lg" target="_blank" rel="noopener noreferrer">
-                                <i class="fas fa-arrow-circle-right" style="padding-right:10px"></i>
-                                Ver site público
-                            </a>
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Destaque 7: Integração e Requisitos Técnicos -->
-                <div class="highlight-card carousel-item" style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1200&q=80');">
-                    <div class="container" style="text-align:center">
-                        <h1 class="highlight-title">Integração e Requisitos Técnicos</h1>
-                        <p class="highlight-lead" style="margin:0 auto">
-                            Preparado para integração futura e com alta performance e segurança.
-                        </p>
-                        <p>
-                            <a href="#" class="btn btn-light btn-lg" target="_blank" rel="noopener noreferrer">
-                                <i class="fas fa-arrow-circle-right" style="padding-right:10px"></i>
-                                Saber mais sobre integração
-                            </a>
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Destaque 8: Investigação em Sistemas Distribuídos -->
-                <div class="highlight-card carousel-item" style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1200&q=80');">
-                    <div class="container" style="text-align:center">
-                        <h1 class="highlight-title">Investigação em Sistemas Distribuídos</h1>
-                        <p class="highlight-lead" style="margin:0 auto">
-                            Pesquisa avançada em arquiteturas distribuídas, computação móvel e engenharia de software.
-                        </p>
-                        <p>
-                            <a href="#publications" class="btn btn-light btn-lg">
-                                <i class="fas fa-arrow-circle-right" style="padding-right:10px"></i>
-                                Ver publicações
-                            </a>
-                        </p>
-                    </div>
-                </div>
-            </div>
-            
-                   <!-- Indicadores do carrossel -->
-                   <div class="carousel-indicators">
-                    <span class="indicator active" data-slide="0"></span>
-                    <span class="indicator" data-slide="1"></span>
-                    <span class="indicator" data-slide="2"></span>
-                    <span class="indicator" data-slide="3"></span>
-                    <span class="indicator" data-slide="4"></span>
-                    <span class="indicator" data-slide="5"></span>
-                    <span class="indicator" data-slide="6"></span>
-                    <span class="indicator" data-slide="7"></span>
-                </div>
-            </div>
-        </div>
-    </section>
-    
     <!-- Seção Sobre -->
     <section id="about" class="section about">
         <div class="container">
@@ -675,7 +825,7 @@
                     <div class="competencia-items">
                         <div class="competencia-item" data-recomendacoes="13">
                             <div class="competencia-icon">
-                                <img src="https://1000logos.net/wp-content/uploads/2023/04/Microsoft-Office-Logo-2012.png" alt="Microsoft Office" class="tech-logo">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/office/office-original.svg" alt="Microsoft Office" class="tech-logo">
                             </div>
                             <div class="competencia-info">
                                 <h4>Microsoft Office</h4>
@@ -842,8 +992,8 @@
                 <div class="teaching-card">
                     <h3><i class="fas fa-book"></i> Material de Apoio</h3>
                     <ul>
-                        <li><a href="#"><i class="fas fa-file-powerpoint"></i> Slides das Aulas</a></li>
-                        <li><a href="#"><i class="fas fa-tasks"></i> Exercícios</a></li>
+                        <li><a href="#"><p></i> Slides das Aulas</a></li>
+                        <li><a href="#"><i></i>Exercícios</a></li>
                         <li><a href="https://www.scopus.com/authid/detail.uri?authorId=55389546100"><i class="fas fa-project-diagram"></i> Projetos</a></li>
                     </ul>
                 </div>
@@ -874,7 +1024,6 @@
                             <a href="mailto:ngpombo@ubi.pt">ngpombo@ubi.pt</a>
                         </div>
                     </div>
-
 
                     <div class="contact-item">
                         <i class="fas fa-building"></i>
@@ -908,6 +1057,11 @@
             </div>
         </div>
     </section>
+
+    <!-- Botão Voltar ao Topo -->
+    <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+        <i class="fas fa-arrow-up"></i>
+    </button>
 
     <!-- Rodapé -->
     <footer class="footer">
